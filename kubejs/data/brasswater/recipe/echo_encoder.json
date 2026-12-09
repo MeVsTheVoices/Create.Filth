@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [{"item": "minecraft:compass"}, {"item": "minecraft:amethyst_shard"}, {"item": "minecraft:emerald"}],
+  "result": {"id": "ftbunearthed:echo_encoder"}
+}

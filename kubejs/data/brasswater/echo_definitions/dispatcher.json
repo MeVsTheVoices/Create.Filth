@@ -1,0 +1,13 @@
+{
+  "id": "brasswater:dispatcher",
+  "title": "The Brasswater Dispatcher",
+  "model": {"villager_data": {"type": "minecraft:plains", "profession": "minecraft:cartographer", "level": 3}},
+  "stages": [{
+    "title": "First Service",
+    "lore": [{"type": "ftbechoes:text", "text": "When the fog swallowed both signals, we worked the harbor by ear. One bell for the ferry. Two for the milk train. Three, and every hand on the platform knew someone was coming home."}],
+    "required_stage": "brasswater_dispatcher",
+    "not_ready": "File your freight ledger and collect the Platform Zero quest reward.",
+    "ready": "Your name is on the duty sheet. Hang this where both crews can hear it.",
+    "completion_reward": {"item": {"id": "minecraft:bell", "count": 1}, "description": "The first station bell"}
+  }]
+}

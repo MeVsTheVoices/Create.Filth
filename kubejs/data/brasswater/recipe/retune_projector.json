@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [{"item": "ftbechoes:echo_projector"}, {"item": "minecraft:redstone"}],
+  "result": {"id": "ftbechoes:echo_projector", "components": {"minecraft:block_entity_data": {"id": "ftbechoes:core", "echo_id": "brasswater:dispatcher"}}}
+}

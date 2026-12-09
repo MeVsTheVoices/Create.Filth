@@ -1,0 +1,9 @@
+{
+  "type": "ftbunearthed:unearther",
+  "input_block": "minecraft:mud",
+  "tool_item": {"item": "minecraft:brush"},
+  "worker": {"profession": "minecraft:mason"},
+  "processing_time": 120,
+  "damage_chance": 0.25,
+  "output_items": [{"chance": 1.0, "item": {"count": 1, "id": "minecraft:packed_mud"}}]
+}

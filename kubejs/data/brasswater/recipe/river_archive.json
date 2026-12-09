@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["BGB", "CHC", "BBB"],
+  "key": {
+    "B": {"item": "minecraft:bricks"},
+    "G": {"item": "minecraft:tinted_glass"},
+    "C": {"item": "minecraft:copper_ingot"},
+    "H": {"item": "minecraft:hopper"}
+  },
+  "result": {"id": "ftbunearthed:core"}
+}

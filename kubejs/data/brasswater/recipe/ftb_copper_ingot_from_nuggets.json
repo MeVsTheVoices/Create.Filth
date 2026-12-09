@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [{"type": "ftbmaterials:components_available", "used_materials": ["copper_nugget"]}],
+  "pattern": ["NNN", "NNN", "NNN"],
+  "key": {"N": {"item": "ftbmaterials:copper_nugget"}},
+  "result": {"id": "minecraft:copper_ingot", "count": 1}
+}

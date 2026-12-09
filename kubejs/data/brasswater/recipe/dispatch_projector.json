@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" A ", "GCG", "III"],
+  "key": {
+    "A": {"item": "minecraft:amethyst_shard"},
+    "G": {"item": "minecraft:glass"},
+    "C": {"item": "minecraft:comparator"},
+    "I": {"item": "minecraft:iron_ingot"}
+  },
+  "result": {"id": "ftbechoes:echo_projector", "components": {"minecraft:block_entity_data": {"id": "ftbechoes:core", "echo_id": "brasswater:dispatcher"}}}
+}
